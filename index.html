@@ -4,15 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/style/style.css">
+    <link rel="stylesheet" href="src/style/header.css">
     <title>Food</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
 <body>
     <header>
         <nav id="navbar">
-            <i class="fa-solid fa-burger" id="nav_logo">FOOD</i>
+            <div id="nav_logo">
+                <i class="fa-solid fa-burger"></i>
+                <span>FOOD</span>
+            </div>
 
             <ul id="nav_list">
-                <li class="nav_item">
+                <li class="nav_item active">
                     <a href="#home">Início</a>
                 </li>
                 <li class="nav_item">
@@ -30,8 +37,9 @@
             <button id="mobile_btn">
                 <i class="fa-solid fa-bars"></i>
             </button>
+        </nav>
 
-            <div id="mobile_menu">
+        <div id="mobile_menu">
 
                 <ul id="mobile_nav_list">
                     <li class="nav_item">
@@ -49,7 +57,7 @@
                     Peça aqui
                 </button>
             </div>
-        </nav>
     </header>
+    <script src="src/javascript/script.js"></script>
 </body>
 </html>
